@@ -1,0 +1,46 @@
+# Quantsion — Market Structure & Microstructure Guides
+
+**Quantitative Intelligence Systems · See beyond price**
+
+Open educational documentation published by **[Quantsion](https://quantsion.com/)** covering structural market analysis, Auction Market Theory, and multi-day profile reading — available in **English, Turkish, German, French, and Spanish**.
+
+Explore live market structure tools in **[Quantsion Terminal](https://quantsion.com/terminal.html)**.
+
+---
+
+![Volume Profile Anatomy](assets/volume-profile-anatomy.svg)
+
+---
+
+## Published Guides
+
+### 1. Volume Profile & Auction Market Theory
+
+Covers `POC`, `Value Area (VAH / VAL)`, `HVN / LVN`, `nPOC`, `Single Prints`, `P / b / D / B` profile shapes, **2-day and 7-day composite profiles**, acceptance vs. rejection dynamics, a 5-step reading framework, and structural risk management — accompanied by 3 vector diagrams.
+
+| Language | Guide | Quantsion Terminal |
+| :--- | :--- | :--- |
+| **English (EN)** | [Volume Profile & Auction Market Theory: Advanced Trader Guide](volume-profile/en/volume-profile-guide.md) | [quantsion.com/terminal.html](https://quantsion.com/terminal.html) |
+| **Türkçe (TR)** | [Volume Profile (Hacim Profili) ve Müzayede Piyasası Teorisi Rehberi](volume-profile/tr/volume-profile-rehberi.md) | [quantsion.com/tr/terminal.html](https://quantsion.com/tr/terminal.html) |
+| **Deutsch (DE)** | [Volume Profile & Auction Market Theory: Leitfaden für fortgeschrittene Trader](volume-profile/de/volume-profile-leitfaden.md) | [quantsion.com/de/terminal.html](https://quantsion.com/de/terminal.html) |
+| **Français (FR)** | [Volume Profile et Théorie des Marchés d'Enchères : Guide Avancé du Trader](volume-profile/fr/guide-volume-profile.md) | [quantsion.com/fr/terminal.html](https://quantsion.com/fr/terminal.html) |
+| **Español (ES)** | [Volume Profile y Teoría del Mercado de Subastas: Guía Avanzada para Traders](volume-profile/es/guia-volume-profile.md) | [quantsion.com/es/terminal.html](https://quantsion.com/es/terminal.html) |
+
+---
+
+## Upcoming Guides in This Series
+
+* **TPO (Time Price Opportunity) & Market Profile** *(EN · TR · DE · FR · ES)*
+* **Order Flow & Footprint Analysis** *(EN · TR · DE · FR · ES)*
+* **Global Market Sessions & Liquidity Windows** *(EN · TR · DE · FR · ES)*
+
+---
+
+## Official Links
+
+* **Website:** [https://quantsion.com](https://quantsion.com/)
+* **Quantsion Terminal:** [https://quantsion.com/terminal.html](https://quantsion.com/terminal.html)
+* **Contact:** `info@quantsion.com`
+
+> **Disclaimer:** All guides in this repository are published strictly for educational and informational purposes and do not constitute financial advice, investment recommendations, or trade signals.
+> **Quantsion Software LLC** — Sheridan, WY 82801, United States
