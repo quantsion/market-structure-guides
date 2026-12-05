@@ -26,11 +26,22 @@ Covers `POC`, `Value Area (VAH / VAL)`, `HVN / LVN`, `nPOC`, `Single Prints`, `P
 | **Français (FR)** | [Volume Profile et Théorie des Marchés d'Enchères : Guide Avancé du Trader](volume-profile/fr/guide-volume-profile.md) | [quantsion.com/fr/terminal.html](https://quantsion.com/fr/terminal.html) |
 | **Español (ES)** | [Volume Profile y Teoría del Mercado de Subastas: Guía Avanzada para Traders](volume-profile/es/guia-volume-profile.md) | [quantsion.com/es/terminal.html](https://quantsion.com/es/terminal.html) |
 
+### 2. TPO (Time Price Opportunity) & Market Profile
+
+Covers lettered TPO profiles, `Initial Balance (IB)` and `IB±½ / IB±1` extensions, `tPOC`, `tVAH / tVAL`, `Buying / Selling Tails`, `Poor High / Poor Low (PH / PL)`, `Single Prints (SP)`, `dPOC`, `Rotation Factor (RF)`, **2-day and 7-day composite TPO**, Day Types, Opening Types, and the 80% Rule — accompanied by 3 vector diagrams.
+
+| Language | Guide | Quantsion Terminal |
+| :--- | :--- | :--- |
+| **English (EN)** | [TPO (Time Price Opportunity) & Market Profile: Advanced Trader Guide](tpo/en/tpo-market-profile-guide.md) | [quantsion.com/terminal.html](https://quantsion.com/terminal.html) |
+| **Türkçe (TR)** | [TPO (Time Price Opportunity) ve Market Profile Rehberi](tpo/tr/tpo-market-profile-rehberi.md) | [quantsion.com/tr/terminal.html](https://quantsion.com/tr/terminal.html) |
+| **Deutsch (DE)** | [TPO (Time Price Opportunity) & Market Profile: Leitfaden für fortgeschrittene Trader](tpo/de/tpo-market-profile-leitfaden.md) | [quantsion.com/de/terminal.html](https://quantsion.com/de/terminal.html) |
+| **Français (FR)** | [TPO (Time Price Opportunity) et Market Profile : Guide Avancé du Trader](tpo/fr/guide-tpo-market-profile.md) | [quantsion.com/fr/terminal.html](https://quantsion.com/fr/terminal.html) |
+| **Español (ES)** | [TPO (Time Price Opportunity) y Market Profile: Guía Avanzada para Traders](tpo/es/guia-tpo-market-profile.md) | [quantsion.com/es/terminal.html](https://quantsion.com/es/terminal.html) |
+
 ---
 
 ## Upcoming Guides in This Series
 
-* **TPO (Time Price Opportunity) & Market Profile** *(EN · TR · DE · FR · ES)*
 * **Order Flow & Footprint Analysis** *(EN · TR · DE · FR · ES)*
 * **Global Market Sessions & Liquidity Windows** *(EN · TR · DE · FR · ES)*
 
