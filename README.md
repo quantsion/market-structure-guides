@@ -47,10 +47,17 @@ Covers lettered TPO profiles, `Initial Balance (IB)` and `IB±½ / IB±1` extens
 
 ---
 
-## Official Links
+## Official Links & Publications
 
 * **Website:** [https://quantsion.com](https://quantsion.com/)
 * **Quantsion Terminal:** [https://quantsion.com/terminal.html](https://quantsion.com/terminal.html)
+* **Methodology Library (All 11 Guides × 5 Languages):** [https://quantsion.com/guides.html](https://quantsion.com/guides.html)
+* **Market Data API (v1):** [https://quantsion.com/api-docs.html](https://quantsion.com/api-docs.html)
+* **Official Medium (`@quantsion`):** [https://medium.com/@quantsion](https://medium.com/@quantsion)
+  * [Volume Profile & Auction Market Theory (Medium Edition)](https://medium.com/@quantsion/volume-profile-auction-market-theory-advanced-trader-guide-a87927d29f1b)
+  * [TPO & Market Profile (Medium Edition)](https://medium.com/@quantsion/tpo-time-price-opportunity-market-profile-advanced-trader-guide-3d65ece95178)
+  * [7 Institutional Quant Validation Rules Before Deploying Any Live Trading Model](https://medium.com/@quantsion/7-institutional-quant-validation-rules-before-deploying-any-live-trading-model-a3e655f6ade9)
+  * [Quantsion: Seeing Beyond Price with Order Flow, Liquidity, and Market Structure](https://medium.com/@quantsion/quantsion-seeing-beyond-price-with-order-flow-liquidity-and-market-structure-fb0dd502697e)
 * **Contact:** `info@quantsion.com`
 
 > **Disclaimer:** All guides in this repository are published strictly for educational and informational purposes and do not constitute financial advice, investment recommendations, or trade signals.
